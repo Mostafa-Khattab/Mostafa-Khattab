@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostafa Khattab – Product Owner and Project Manager portfolio</title>
+<meta name="description" content="Selected projects from a PSPO I and PMP certified cloud support engineer moving into product ownership and project management.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2f6; --surface:#ffffff; --ink:#14233a; --muted:#53627a;
+  --line:#cfd8e3; --accent:#0b5fd1; --now:#0b5fd1; --next:#1b8a6b; --later:#7a5bc7;
+  --head:"Bricolage Grotesque","Trebuchet MS",sans-serif;
+  --body:"Instrument Sans","Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1826;--surface:#16233a;--ink:#e8eef7;--muted:#9fb0c8;--line:#2a3b56;--accent:#6aa6ff;--now:#6aa6ff;--next:#4fd0a5;--later:#b69cff}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0}
+header{padding:4rem 0 2.5rem}
+h1{font-size:clamp(2.4rem,6vw,3.9rem);letter-spacing:-.02em}
+.role{font-size:1.3rem;margin:.75rem 0 0;max-width:38rem}
+.certs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0 0;padding:0;list-style:none}
+.certs li{border:1.5px solid var(--ink);border-radius:999px;padding:.2rem .85rem;font-weight:600;font-size:.95rem}
+.links{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:1.5rem;font-weight:600}
+.lede{max-width:40rem;margin:1.75rem 0 0;color:var(--muted)}
+section{padding:2.5rem 0}
+h2{font-size:1.9rem;margin-bottom:.35rem}
+.sub{color:var(--muted);margin:0 0 1.5rem;max-width:42rem}
+.project{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.75rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.5rem;margin:0 0 1.75rem}
+.facts h3{font-size:1.05rem;margin-bottom:.3rem}
+.facts p{margin:0}
+.rm{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:0 0 1.5rem}
+.col{border-top:5px solid var(--c);padding:.75rem 0 0}
+.col h3{font-size:1.1rem;color:var(--c)}
+.col .when{font-size:.9rem;color:var(--muted);margin:.1rem 0 .5rem}
+.col ul{margin:0;padding-left:1.1rem}
+.col li{margin-bottom:.35rem}
+.now{--c:var(--now)} .next{--c:var(--next)} .later{--c:var(--later)}
+.note{border-left:4px solid var(--line);padding-left:1rem;margin:0 0 1.5rem;color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;list-style:none}
+.skills li{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:.2rem .65rem;font-size:.95rem}
+.more{margin-top:1.5rem}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+  <h1>Mostafa Khattab</h1>
+  <p class="role">Cloud and virtualization support engineer at IBM, moving into product owner and project manager roles.</p>
+  <ul class="certs" aria-label="Certifications">
+    <li>PSPO I</li>
+    <li>PMP</li>
+  </ul>
+  <div class="links">
+    <a href="cv.pdf">Download my CV</a>
+    <a href="www.linkedin.com/in/mostafa-khattab-7a62b91a2">LinkedIn</a>
+    <a href="khattabmostafa97@gmail.com">Email</a>
+  </div>
+  <p class="lede">I spend my days with engineers and customers, so I know where their time goes. Below is a project where I used product thinking to fix a daily pain point: I defined the problem, wrote the backlog and planned the roadmap.</p>
+</div>
+</header>
+
+<main>
+<section aria-labelledby="p1">
+<div class="wrap">
+  <h2 id="p1">Tech Doc Search</h2>
+  <p class="sub">A Chrome extension and AI-assistant integration that helps support engineers find the right product documentation while working a case.</p>
+
+  <article class="project">
+    <div class="facts">
+      <div><h3>Problem</h3><p>The documentation site could only filter by one title phrase, so engineers lost time searching and rewording while a customer waited.</p></div>
+      <div><h3>What I did</h3><p>Built and shipped the tool, wrote the user stories with acceptance criteria, and set a prioritised roadmap for what comes next.</p></div>
+      <div><h3>Result</h3><p>8 extension releases in the first month, plus an AI-assistant integration. 17 user stories delivered.</p></div>
+    </div>
+
+    <h3 style="margin-bottom:.75rem">Product roadmap</h3>
+    <div class="rm">
+      <div class="col now">
+        <h3>Now</h3><p class="when">Next 2 to 4 weeks</p>
+        <ul>
+          <li>Give the assistant and the extension the same answers</li>
+          <li>Put everything under version control with automated tests</li>
+        </ul>
+      </div>
+      <div class="col next">
+        <h3>Next</h3><p class="when">1 to 2 months</p>
+        <ul>
+          <li>Sorting, filtering, “load more” and copy-ready citations</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="note">Scope decision: the tool stays read-only by design, so it can never edit or delete documents. I also logged open questions on security and audience, and defined how success will be measured: time to the first relevant document, and the share of searches that return a result.</p>
+
+    <ul class="skills" aria-label="Skills shown in this project">
+      <li>Product roadmap</li>
+      <li>User stories and acceptance criteria</li>
+      <li>Backlog prioritisation</li>
+      <li>Success metrics</li>
+      <li>Stakeholder questions and risks</li>
+    </ul>
+  </article>
+</div>
+</section>
+
+<!-- To add another project, copy the whole <section> below, remove the comment markers and edit the text.
+<section aria-labelledby="p2">
+<div class="wrap">
+  <h2 id="p2">Project name</h2>
+  <p class="sub">One sentence on what it was.</p>
+  <article class="project">
+    <div class="facts">
+      <div><h3>Problem</h3><p>...</p></div>
+      <div><h3>What I did</h3><p>...</p></div>
+      <div><h3>Result</h3><p>...</p></div>
+    </div>
+    <ul class="skills"><li>Skill</li><li>Skill</li></ul>
+  </article>
+</div>
+</section>
+-->
+</main>
+
+<footer>
+<div class="wrap">Project descriptions are kept general and contain no confidential company or customer information.</div>
+</footer>
+</body>
+</html>
